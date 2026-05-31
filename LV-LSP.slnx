@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LV.LSP/LV.LSP.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LV.LSP.Tests/LV.LSP.Tests.csproj" />
+  </Folder>
+</Solution>
